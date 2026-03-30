@@ -26,6 +26,7 @@
 - [Mimari](#-mimari)
 - [Tech Stack](#-tech-stack)
 - [Kurulum](#-kurulum)
+- [**Projeyi Çalıştırma**](#️-projeyi-çalıştırma) ⬅️
 - [Kullanım](#-kullanım)
 - [Proje Yapısı](#-proje-yapısı)
 - [API Referansı](#-api-referansı)
@@ -159,10 +160,11 @@ URL girin → AI araştırır → SEO planlar → Ürünleri doğrular → Yazar
 
 ### Gereksinimler
 
-- Node.js 18+
-- npm 9+
-- OpenAI API anahtarı
-- Convex hesabı (ücretsiz)
+- **Node.js** 18+ ([indir](https://nodejs.org))
+- **npm** 9+
+- **OpenAI API anahtarı** ([al](https://platform.openai.com/api-keys))
+- **Convex hesabı** (ücretsiz — [convex.dev](https://convex.dev))
+- **Stripe hesabı** (opsiyonel, ödeme sistemi için — [stripe.com](https://stripe.com))
 
 ### 1. Repo'yu Klonlayın
 
@@ -191,44 +193,154 @@ cp .env.example .env
 cp web/.env.example web/.env.local
 ```
 
-`.env` dosyasını düzenleyin:
+**Kök `.env` dosyasını düzenleyin** (AI Engine + Worker için):
 ```env
+# Zorunlu
+CONVEX_URL=https://your-project.eu-west-1.convex.cloud
 OPENAI_API_KEY=sk-your-api-key-here
 OPENAI_MODEL=gpt-4o-mini
+
+# Opsiyonel — OpenRouter kullanmak isterseniz
+# OPENAI_BASE_URL=https://openrouter.ai/api/v1
+# OPENAI_API_KEY=sk-or-v1-...
+# OPENAI_MODEL=openai/gpt-4o-mini
+
+# Opsiyonel — WordPress aktarımı
+# WP_SITE_URL=https://siteniz.com
+# WP_USERNAME=admin
+# WP_APP_PASSWORD=xxxx xxxx xxxx xxxx
 ```
+
+**`web/.env.local` dosyasını düzenleyin** (Next.js uygulaması için):
+```env
+# Convex (npx convex dev çalıştırınca otomatik eklenir)
+CONVEX_DEPLOYMENT=dev:your-project-id
+NEXT_PUBLIC_CONVEX_URL=https://your-project.eu-west-1.convex.cloud
+
+# Auth (min 32 karakter — production'da güçlü bir değer kullanın)
+AUTH_SECRET=your-secret-change-in-production-min-32-chars
+
+# Stripe (opsiyonel — ödeme sistemi için)
+STRIPE_SECRET_KEY=sk_test_...
+STRIPE_WEBHOOK_SECRET=whsec_...
+NEXT_PUBLIC_APP_URL=http://localhost:3002
+```
+
+> ⚠️ **Önemli:** Kök `.env`'deki `CONVEX_URL` ile `web/.env.local`'daki `NEXT_PUBLIC_CONVEX_URL` **aynı** Convex deployment URL'sine işaret etmelidir.
 
 ### 4. Convex'i Başlatın
 
 ```bash
-cd web
-npx convex dev
+# Proje kökünden
+npm run convex:dev
+# veya: cd web && npx convex dev
 ```
 
-### 5. Web Uygulamasını Başlatın
+İlk çalıştırmada Convex CLI sizi proje oluşturma/bağlama adımlarında yönlendirir.
+
+### 5. Varsayılan Verileri Yükleyin (İlk Kurulum)
+
+Convex deploy edildikten sonra seed verilerini oluşturun:
 
 ```bash
-# Proje kökünden
-npm run web:dev
+npx convex run seed:ensureDefaults
 ```
 
-Uygulama `http://localhost:3002` adresinde çalışacaktır.
+Bu komut varsayılan plan, kategori ve diğer gerekli verileri oluşturur.
 
 ---
 
-## 📖 Kullanım
+## ▶️ Projeyi Çalıştırma
 
-### CLI ile Makale Üretimi
+Projeyi çalıştırmak için **3 ayrı terminal** kullanmanız gerekir:
+
+### Hızlı Başlangıç
 
 ```bash
-# Tek keyword ile
+# Terminal 1 — Convex Backend (gerçek zamanlı veritabanı)
+npm run convex:dev
+
+# Terminal 2 — Web Uygulaması (Next.js dashboard)
+npm run web:dev
+
+# Terminal 3 — Worker (opsiyonel, AI makale üretimi için)
+npm run worker
+```
+
+> 🌐 Uygulama **http://localhost:3002** adresinde çalışır.
+
+### Adım Adım Detaylı Başlatma
+
+#### Terminal 1: Convex Backend
+
+```bash
+npm run convex:dev
+```
+
+- "Convex functions ready!" mesajını görene kadar bekleyin
+- Bu terminal açık kalmalıdır (real-time sync sağlar)
+- Schema değişiklikleri otomatik deploy edilir
+
+#### Terminal 2: Next.js Web Uygulaması
+
+```bash
+npm run web:dev
+```
+
+- http://localhost:3002 adresinde yayınlanır
+- Dashboard: http://localhost:3002/dashboard
+- Blog: http://localhost:3002/blog
+- Fiyatlandırma: http://localhost:3002/pricing
+
+#### Terminal 3: Queue Worker (Opsiyonel)
+
+```bash
+npm run worker
+```
+
+- ⚠️ **Convex hazır olduktan sonra** başlatın ("Convex functions ready!" mesajını bekleyin)
+- Dashboard'dan oluşturulan işleri arka planda işler
+- AI agent pipeline'ını çalıştırır (Research → SEO → Write → Review → Publish)
+- `WORKER_CONCURRENCY` env ile eş zamanlı iş sayısını ayarlayabilirsiniz
+
+### Başlatma Sırası
+
+```
+1. Convex Backend  →  "Convex functions ready!" bekleyin
+2. Web Uygulaması  →  http://localhost:3002 açılır
+3. Worker          →  Kuyruk işlemeye başlar
+```
+
+> 💡 **Not:** Worker olmadan da web uygulamasını kullanabilirsiniz. Worker yalnızca kuyruktan makale üretimi için gereklidir.
+
+### CLI ile Makale Üretimi (Dashboard Olmadan)
+
+Terminalden doğrudan makale üretmek isterseniz:
+
+```bash
+# Tek keyword ile makale üretimi
 npm run run-workflow
 
-# URL'den otomatik keyword çıkarma
+# URL'den otomatik keyword çıkarma + makale
 npm run run-from-url
 
 # İçerik kümeleme (1 URL → 10+ makale)
 npm run run-cluster
 ```
+
+### Sorun Giderme
+
+| Sorun | Çözüm |
+|-------|--------|
+| `Convex functions ready!` gelmezse | `web/.env.local` dosyasında `CONVEX_DEPLOYMENT` doğru mu kontrol edin |
+| Worker bağlantı hatası | Kök `.env`'deki `CONVEX_URL` değerini kontrol edin |
+| `OPENAI_API_KEY` hatası | API anahtarınızın geçerli ve bakiyenizin yeterli olduğundan emin olun |
+| Port 3002 meşgul | Başka bir işlem portu kullanıyorsa `npx kill-port 3002` ile kapatın |
+| Stripe webhook hatası | `STRIPE_WEBHOOK_SECRET` doğru mu, Stripe Dashboard'dan kontrol edin |
+
+---
+
+## 📖 Kullanım
 
 ### Web Dashboard
 
@@ -238,12 +350,6 @@ npm run run-cluster
 4. **API Keys** (`/dashboard/api-keys`) → API anahtar yönetimi
 5. **Billing** (`/dashboard/billing`) → Plan ve fatura yönetimi
 6. **Blog** (`/blog`) → Yayınlanan makaleleri görüntüleme
-
-### Worker (Arka Plan İşleme)
-
-```bash
-npm run worker
-```
 
 ### Input Format
 
@@ -256,7 +362,6 @@ npm run worker
     "notes": "Focus on budget options under $500"
   }
 ]
-```
 
 ---
 
@@ -369,7 +474,3 @@ Content-Type: application/json
 Bu proje [MIT](LICENSE) lisansı ile lisanslanmıştır.
 
 ---
-
-<p align="center">
-  <sub>Built with ❤️ using AI</sub>
-</p>
