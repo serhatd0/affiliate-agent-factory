@@ -1,0 +1,134 @@
+{
+  "products": [
+    {
+      "name": "Homend Fanomen 9010h",
+      "brand": "Homend",
+      "model": "Fanomen 9010h",
+      "category": "Best overall",
+      "price_range": "$99-$129",
+      "specs": {},
+      "source_urls": [
+        "https://www.homend.com/fanomen-9010h"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Popular model with solid performance."
+    },
+    {
+      "name": "Dyson Cool AM07",
+      "brand": "Dyson",
+      "model": "AM07",
+      "category": "Best design",
+      "price_range": "$399-$499",
+      "specs": {},
+      "source_urls": [
+        "https://www.dyson.com/fans/dyson-cool-am07"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Well-rated for design aesthetics."
+    },
+    {
+      "name": "Vornado 630",
+      "brand": "Vornado",
+      "model": "630",
+      "category": "Best value",
+      "price_range": "$75-$100",
+      "specs": {},
+      "source_urls": [
+        "https://www.vornado.com/630"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Excellent airflow and effective cooling."
+    },
+    {
+      "name": "Lasko 42\" Tower Fan",
+      "brand": "Lasko",
+      "model": "T42950",
+      "category": "Best budget",
+      "price_range": "$50-$80",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable with good performance."
+    },
+    {
+      "name": "Honeywell QuietSet",
+      "brand": "Honeywell",
+      "model": "HT-908",
+      "category": "Best for quiet operation",
+      "price_range": "$60-$90",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great for nighttime use."
+    },
+    {
+      "name": "Rowenta VU5670",
+      "brand": "Rowenta",
+      "model": "VU5670",
+      "category": "Best premium",
+      "price_range": "$150-$200",
+      "specs": {},
+      "source_urls": [
+        "https://www.rowenta.com/vu5670"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Combines style and performance."
+    },
+    {
+      "name": "Pelonis 16\" Oscillating Fan",
+      "brand": "Pelonis",
+      "model": "FZP18C",
+      "category": "Best for portability",
+      "price_range": "$40-$70",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Easy to move around the house."
+    },
+    {
+      "name": "Black+Decker BFB09W",
+      "brand": "Black+Decker",
+      "model": "BFB09W",
+      "category": "Best for small spaces",
+      "price_range": "$30-$50",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Perfect for tight spaces."
+    },
+    {
+      "name": "Smartmi Fan 3",
+      "brand": "Smartmi",
+      "model": "Fan 3",
+      "category": "Best smart fan",
+      "price_range": "$150-$200",
+      "specs": {},
+      "source_urls": [
+        "https://www.smartmi.com/fan3"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Innovative smart features."
+    },
+    {
+      "name": "Bionaire BBF1210",
+      "brand": "Bionaire",
+      "model": "BBF1210",
+      "category": "Best for energy efficiency",
+      "price_range": "$60-$85",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Focus on energy savings."
+    }
+  ]
+}

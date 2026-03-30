@@ -1,0 +1,25 @@
+{
+  "score": 60,
+  "feedback": [],
+  "suggestions": [],
+  "approved": false,
+  "rejectionReasons": [
+    {
+      "type": "word_count_below_minimum",
+      "location": "writer_output.wordCount",
+      "evidence": "2118",
+      "reason": "Article has 2118 words, which is below the minimum required."
+    }
+  ],
+  "critical_issues": [
+    {
+      "type": "word_count_below_minimum",
+      "location": "writer_output.wordCount",
+      "evidence": "2118",
+      "reason": "Article has 2118 words, which is below the minimum required."
+    }
+  ],
+  "required_fixes_before_publish": [
+    "Ensure the article has at least 2000 words"
+  ]
+}

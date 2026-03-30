@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": ["status", "reason", "rejectionReasons"],
+      "properties": {
+        "status": { "const": "blocked" },
+        "reason": { "type": "string" },
+        "rejectionReasons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["type", "location", "evidence", "reason"],
+            "properties": {
+              "type": { "type": "string" },
+              "location": { "type": "string" },
+              "evidence": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": ["slug", "title", "metaDescription"],
+      "properties": {
+        "slug": { "type": "string" },
+        "title": { "type": "string" },
+        "metaTitle": { "type": "string" },
+        "metaDescription": { "type": "string" },
+        "excerpt": { "type": "string" },
+        "markdown": { "type": "string" },
+        "html": { "type": "string" },
+        "faq": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "question": { "type": "string" },
+              "answer": { "type": "string" }
+            }
+          }
+        },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "categories": { "type": "array", "items": { "type": "string" } },
+        "schema": { "type": "object" },
+        "publish_ready": { "type": "boolean" },
+        "publishedAt": { "type": "string" },
+        "finalContent": { "type": "string" },
+        "metadata": {
+          "type": "object",
+          "properties": {
+            "slug": { "type": "string" },
+            "title": { "type": "string" },
+            "metaDescription": { "type": "string" },
+            "publishedAt": { "type": "string" }
+          }
+        }
+      },
+      "description": "Must have either html or finalContent for publishable content"
+    }
+  ]
+}

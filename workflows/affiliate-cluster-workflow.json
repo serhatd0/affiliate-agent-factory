@@ -1,0 +1,55 @@
+{
+  "name": "affiliate-cluster",
+  "steps": [
+    {
+      "id": "seo_strategy",
+      "agent": "seo-strategist",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "cluster_research",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "writing",
+      "agent": "writer",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "cluster_research",
+        "seo_output": "seo_strategy",
+        "product_candidates": "product_grounding",
+        "product_grounding_output": "product_grounding",
+        "affiliate_links": "affiliate_links",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "review",
+      "agent": "reviewer",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "cluster_research",
+        "seo_strategy": "seo_strategy",
+        "product_grounding": "product_grounding",
+        "writer_output": "writing",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "publishing_package",
+      "agent": "publisher",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "cluster_research",
+        "seo_strategy": "seo_strategy",
+        "writer_output": "writing",
+        "review_output": "review",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    }
+  ]
+}

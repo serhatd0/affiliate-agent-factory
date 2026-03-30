@@ -1,0 +1,169 @@
+{
+  "products": [
+    {
+      "name": "Samsung Family Hub Smart Refrigerator",
+      "brand": "Samsung",
+      "model": "RF23M8970SR",
+      "category": "Best overall",
+      "price_range": "$3,499-$4,499",
+      "specs": {},
+      "source_urls": [
+        "https://www.samsung.com/us/home-appliances/refrigerators/family-hub"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "A leading smart fridge with various connectivity features."
+    },
+    {
+      "name": "iRobot Roomba j7+ Robot Vacuum",
+      "brand": "iRobot",
+      "model": "j7+",
+      "category": "Best for convenience",
+      "price_range": "$849-$999",
+      "specs": {},
+      "source_urls": [
+        "https://www.irobot.com/roomba-j7"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Renowned for its smart features and efficiency."
+    },
+    {
+      "name": "Ninja Foodi Air Fryer Oven",
+      "brand": "Ninja",
+      "model": "SP101",
+      "category": "Best air fryer",
+      "price_range": "$199-$249",
+      "specs": {},
+      "source_urls": [
+        "https://www.ninjakitchen.com/air-fryer-oven"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Versatile appliance with multiple cooking functions."
+    },
+    {
+      "name": "Breville Super Q Blender",
+      "brand": "Breville",
+      "model": "BBL920",
+      "category": "Best premium blender",
+      "price_range": "$499-$599",
+      "specs": {},
+      "source_urls": [
+        "https://www.breville.com/us/en/products/blenders/super-q.html"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Top-tier blender with advanced features for smoothies and more."
+    },
+    {
+      "name": "Cuisinart Electric Kettle",
+      "brand": "Cuisinart",
+      "model": "CPK-17",
+      "category": "Best electric kettle",
+      "price_range": "$99-$120",
+      "specs": {},
+      "source_urls": [
+        "https://www.cuisinart.com/shopping/appliances/tea_and_coffee/cpk-17.html"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Ideal for tea enthusiasts with precise temperature settings."
+    },
+    {
+      "name": "Dyson V15 Detect Cordless Vacuum",
+      "brand": "Dyson",
+      "model": "V15 Detect",
+      "category": "Best cord-free vacuum",
+      "price_range": "$699-$799",
+      "specs": {},
+      "source_urls": [
+        "https://www.dyson.com/vacuums/cordless/v15-detect"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Innovative vacuum with advanced features and strong suction."
+    },
+    {
+      "name": "GE Profile Smart Dishwasher",
+      "brand": "GE Appliances",
+      "model": "PDP681SBSS",
+      "category": "Best dishwasher",
+      "price_range": "$999-$1,199",
+      "specs": {},
+      "source_urls": [
+        "https://www.geappliances.com/appliance/GE-Profile-24-in-Stainless-Steel-Smart-Dishwasher-PDP681SBSS"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Offers smart technology and efficient cleaning."
+    },
+    {
+      "name": "LG Front Load Washer",
+      "brand": "LG",
+      "model": "WM4000HWA",
+      "category": "Best washing machine",
+      "price_range": "$1,199-$1,399",
+      "specs": {},
+      "source_urls": [
+        "https://www.lg.com/us/washers/lg-wm4000hwa-front-load-washer"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Renowned for its reliability and advanced washing technology."
+    },
+    {
+      "name": "Samsung Induction Cooktop",
+      "brand": "Samsung",
+      "model": "NZ30K7880UG",
+      "category": "Best cooktop",
+      "price_range": "$1,299-$1,499",
+      "specs": {},
+      "source_urls": [
+        "https://www.samsung.com/us/home-appliances/cooktops/induction/"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Advanced cooktop with efficient technology for modern kitchens."
+    },
+    {
+      "name": "Instant Pot Duo Crisp",
+      "brand": "Instant Pot",
+      "model": "IP-DUO60",
+      "category": "Best multi-cooker",
+      "price_range": "$99-$120",
+      "specs": {},
+      "source_urls": [
+        "https://instantpot.com/portfolio/duo-crisp-11-in-1-multi-cooker"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Combines multiple cooking functions for convenience."
+    },
+    {
+      "name": "Miele Complete C3 Vacuum Cleaner",
+      "brand": "Miele",
+      "model": "C3",
+      "category": "Best performance vacuum",
+      "price_range": "$999-$1,399",
+      "specs": {},
+      "source_urls": [
+        "https://www.miele.com/en/c/vacuum-cleaners-1164.htm"
+      ],
+      "affiliate_url": "https://app.hb.biz/ZdCNUUokwl1f",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Exceptional filtration and suction for deep cleaning."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "products": [
+    {
+      "name": "Secretlab Titan Evo 2022",
+      "brand": "Secretlab",
+      "model": "Titan Evo 2022",
+      "category": "Best overall",
+      "price_range": "$449-$519",
+      "specs": {},
+      "source_urls": [
+        "https://secretlab.co"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B0DLF9PJHL",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Widely regarded for comfort and ergonomics."
+    },
+    {
+      "name": "Herman Miller Aeron Chair",
+      "brand": "Herman Miller",
+      "model": "Aeron",
+      "category": "Best premium",
+      "price_range": "$1,295-$1,745",
+      "specs": {},
+      "source_urls": [
+        "https://hermanmiller.com"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B0DPWX3WTL/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=7d9cdd5e9ca81a4893715a4a4a6935c6",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Renowned for ergonomic design and longevity."
+    },
+    {
+      "name": "DXRacer Racing Series Chair",
+      "brand": "DXRacer",
+      "model": "Racing Series",
+      "category": "Best for racing games",
+      "price_range": "$299-$399",
+      "specs": {},
+      "source_urls": [
+        "https://dxracer.com"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B08FXLHP5F",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Perfect for gamers who prioritize speed and support."
+    },
+    {
+      "name": "Respawn 110 Racing Style Gaming Chair",
+      "brand": "Respawn",
+      "model": "110",
+      "category": "Best budget",
+      "price_range": "$130-$170",
+      "specs": {},
+      "source_urls": [
+        "https://respawnproducts.com"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B07XG2C4JF",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable with solid features for budget-conscious gamers."
+    },
+    {
+      "name": "Havit Gaming Chair",
+      "brand": "Havit",
+      "model": "Gaming Chair",
+      "category": "Best for long sessions",
+      "price_range": "$120-$160",
+      "specs": {},
+      "source_urls": [
+        "https://havit.hk"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B08P3P8RMV",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Well-constructed chair suitable for extended gaming."
+    },
+    {
+      "name": "Homall Gaming Chair",
+      "brand": "Homall",
+      "model": "GC-001",
+      "category": "Best entry-level",
+      "price_range": "$99-$139",
+      "specs": {},
+      "source_urls": [
+        "https://homall.com"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B07J549D28",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Perfect for gamers just starting out."
+    },
+    {
+      "name": "GTRacing Gaming Chair",
+      "brand": "GTRacing",
+      "model": "GT901",
+      "category": "Best for eSports",
+      "price_range": "$139-$199",
+      "specs": {},
+      "source_urls": [
+        "https://gtracing.com"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B09TTT6G4S",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great support and style for competitive gaming."
+    },
+    {
+      "name": "Noblechairs Hero Series",
+      "brand": "Noblechairs",
+      "model": "Hero",
+      "category": "Best design variety",
+      "price_range": "$399-$499",
+      "specs": {},
+      "source_urls": [
+        "https://noblechairs.com"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B07PD5MKXS",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Stylish and comfortable chair, perfect for home office or gaming."
+    },
+    {
+      "name": "AKRacing Core Series",
+      "brand": "AKRacing",
+      "model": "Core EX",
+      "category": "Best value",
+      "price_range": "$229-$289",
+      "specs": {},
+      "source_urls": [
+        "https://akracing.com"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B01MYTOO8W",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Outstanding balance of comfort and price."
+    },
+    {
+      "name": "Cougar Armor S Gaming Chair",
+      "brand": "Cougar",
+      "model": "Armor S",
+      "category": "Best for customization",
+      "price_range": "$159-$199",
+      "specs": {},
+      "source_urls": [
+        "https://cougargaming.com"
+      ],
+      "affiliate_url": "www.amazon.com/gp/aw/d/B0894QFZSD",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Good for users who want a customizable experience."
+    }
+  ]
+}

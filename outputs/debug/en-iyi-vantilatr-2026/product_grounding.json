@@ -1,0 +1,127 @@
+{
+  "products": [
+    {
+      "name": "Homend Fanomen 9010h",
+      "brand": "Homend",
+      "model": "Fanomen 9010h",
+      "category": "Best overall",
+      "price_range": "$120-$150",
+      "specs": {},
+      "source_urls": [
+        "https://app.hb.biz/iffEKKwYQoht"
+      ],
+      "affiliate_url": "https://app.hb.biz/iffEKKwYQoht",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Current model with good reviews"
+    },
+    {
+      "name": "Dyson Cool AM07",
+      "brand": "Dyson",
+      "model": "AM07",
+      "category": "Best premium",
+      "price_range": "$399-$499",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Known for its design and technology"
+    },
+    {
+      "name": "Lasko 3300 Wind Machine",
+      "brand": "Lasko",
+      "model": "3300",
+      "category": "Best value",
+      "price_range": "$40-$60",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Good airflow and quiet operation"
+    },
+    {
+      "name": "Honeywell TurboForce HT-908",
+      "brand": "Honeywell",
+      "model": "HT-908",
+      "category": "Best portable",
+      "price_range": "$30-$50",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Ideal for small spaces"
+    },
+    {
+      "name": "Vornado 630 Mid-Size Whole Room Fan",
+      "brand": "Vornado",
+      "model": "630",
+      "category": "Best for large rooms",
+      "price_range": "$70-$90",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Effective circulation for larger spaces"
+    },
+    {
+      "name": "Rowenta VU5670 Turbo Silence Fan",
+      "brand": "Rowenta",
+      "model": "VU5670",
+      "category": "Best quiet operation",
+      "price_range": "$80-$100",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Known for its quiet performance"
+    },
+    {
+      "name": "Ozeri Brezza II Dual Oscillating Fan",
+      "brand": "Ozeri",
+      "model": "Brezza II",
+      "category": "Best design",
+      "price_range": "$50-$70",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Stylish design and functionality"
+    },
+    {
+      "name": "TaoTronics TT-F001",
+      "brand": "TaoTronics",
+      "model": "TT-F001",
+      "category": "Best smart features",
+      "price_range": "$80-$110",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Smart features for convenience"
+    },
+    {
+      "name": "Black+Decker BFB0918A",
+      "brand": "Black+Decker",
+      "model": "BFB0918A",
+      "category": "Best budget",
+      "price_range": "$30-$40",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable and easy to use"
+    },
+    {
+      "name": "Holmes HTF3110A",
+      "brand": "Holmes",
+      "model": "HTF3110A",
+      "category": "Best small room",
+      "price_range": "$40-$60",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Perfect for small spaces and easy to store"
+    }
+  ]
+}

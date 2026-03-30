@@ -1,0 +1,23 @@
+{
+  "allowed": false,
+  "reason": "Review not approved",
+  "details": [
+    "review_output.approved is not true"
+  ],
+  "groundingAudit": {
+    "unverified_products_used": [],
+    "suspicious_model_names": [],
+    "normalized_matches": [
+      {
+        "article_product": "Kraft Hart Çift Akülü Şarjlı Yüksek Basınçlı Oto Araba Bahçe Yıkama Sulama ve Temizleme Tabancası",
+        "grounded_product": "Kraft Hart Kraft Hart Çift Akülü Şarjlı Yüksek Basınçlı Oto Araba Bahçe Yıkama Sulama ve Temizleme Tabancası"
+      }
+    ],
+    "unmatched_products": [],
+    "partially_verified_products": [],
+    "warnings": [
+      "Product name normalized: \"Kraft Hart Çift Akülü Şarjlı Yüksek Basınçlı Oto Araba Bahçe Yıkama Sulama ve Temizleme Tabancası\" matched grounded \"Kraft Hart Kraft Hart Çift Akülü Şarjlı Yüksek Basınçlı Oto Araba Bahçe Yıkama Sulama ve Temizleme Tabancası\""
+    ],
+    "passed": true
+  }
+}

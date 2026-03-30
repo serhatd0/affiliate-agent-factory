@@ -1,0 +1,16 @@
+{
+  "unverified_products_used": [],
+  "suspicious_model_names": [],
+  "normalized_matches": [
+    {
+      "article_product": "Skechers Track-Leshur Erkek Siyah Spor Ayakkabı 232758Tk",
+      "grounded_product": "Skechers Skechers Track-Leshur Erkek Siyah Spor Ayakkabı 232758Tk"
+    }
+  ],
+  "unmatched_products": [],
+  "partially_verified_products": [],
+  "warnings": [
+    "Product name normalized: \"Skechers Track-Leshur Erkek Siyah Spor Ayakkabı 232758Tk\" matched grounded \"Skechers Skechers Track-Leshur Erkek Siyah Spor Ayakkabı 232758Tk\""
+  ],
+  "passed": true
+}

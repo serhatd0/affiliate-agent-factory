@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Embed Demo - Harici Site Örneği</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem; }
+    input, button { padding: 0.5rem 1rem; margin: 0.25rem; }
+    article { margin-top: 2rem; padding: 1rem; border: 1px solid #ddd; border-radius: 8px; }
+    article h1 { margin-top: 0; }
+    .prose { line-height: 1.6; }
+    .prose h2 { margin-top: 1.5rem; }
+    .prose table { width: 100%; border-collapse: collapse; }
+    .prose th, .prose td { border: 1px solid #ddd; padding: 0.5rem; }
+    .prose img { max-width: 100%; height: auto; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+  <h1>Harici Site - API Embed Demo</h1>
+  <p>Bu sayfa, Affiliate Agent Factory API'sinden makale çekip gösterir. Kendi sitenize uyarlayabilirsiniz.</p>
+
+  <div>
+    <label>API Base URL: <input type="text" id="baseUrl" value="http://localhost:3002" style="width: 300px;"></label><br>
+    <label>Makale Slug: <input type="text" id="slug" value="" placeholder="örn: en-iyi-vantilator-2026"></label><br>
+    <label>API Key (opsiyonel): <input type="password" id="apiKey" placeholder="API_PUBLIC_KEY"></label><br>
+    <button onclick="loadArticle()">Makale Yükle</button>
+  </div>
+
+  <div id="error" class="error"></div>
+  <article id="article"></article>
+
+  <script>
+    async function loadArticle() {
+      const base = document.getElementById('baseUrl').value.replace(/\/$/, '');
+      const slug = document.getElementById('slug').value.trim();
+      const apiKey = document.getElementById('apiKey').value.trim();
+      const articleEl = document.getElementById('article');
+      const errorEl = document.getElementById('error');
+
+      errorEl.textContent = '';
+      articleEl.innerHTML = 'Yükleniyor...';
+
+      if (!slug) {
+        errorEl.textContent = 'Slug girin.';
+        articleEl.innerHTML = '';
+        return;
+      }
+
+      const headers = {};
+      if (apiKey) headers['X-API-Key'] = apiKey;
+
+      try {
+        const res = await fetch(`${base}/api/public/articles/${encodeURIComponent(slug)}`, { headers });
+        const data = await res.json();
+
+        if (!res.ok) {
+          throw new Error(data.error || res.statusText);
+        }
+
+        document.title = data.title + ' - Demo';
+        articleEl.innerHTML = `
+          <header>
+            <h1>${escapeHtml(data.title)}</h1>
+            ${data.featured_image ? `<img src="${escapeHtml(data.featured_image)}" alt="" style="max-width: 400px; margin: 1rem 0;">` : ''}
+          </header>
+          <div class="prose">${data.content}</div>
+          ${data.schema ? `<script type="application/ld+json">${JSON.stringify(data.schema)}<\/script>` : ''}
+        `;
+      } catch (err) {
+        errorEl.textContent = 'Hata: ' + err.message;
+        articleEl.innerHTML = '';
+      }
+    }
+
+    function escapeHtml(s) {
+      const div = document.createElement('div');
+      div.textContent = s;
+      return div.innerHTML;
+    }
+  </script>
+</body>
+</html>

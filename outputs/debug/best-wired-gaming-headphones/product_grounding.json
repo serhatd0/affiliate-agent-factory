@@ -1,0 +1,90 @@
+{
+  "products": [
+    {
+      "name": "HyperX Cloud III Kırmızı Siyah Kablolu Oyuncu Kulaklığı",
+      "brand": "HyperX",
+      "model": "Cloud III",
+      "category": "Best overall",
+      "price_range": "$99-$129",
+      "specs": {},
+      "source_urls": [
+        "https://www.hepsiburada.com/hyperx-cloud-iii-kirmizi-siyah-kablolu-oyuncu-kulakligi-727a9aa-p-HBCV00004P17DG?magaza=Hepsiburada"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Current model, widely available"
+    },
+    {
+      "name": "SteelSeries Arctis Pro",
+      "brand": "SteelSeries",
+      "model": "Arctis Pro",
+      "category": "Best sound quality",
+      "price_range": "$199-$249",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Renowned for excellent audio quality."
+    },
+    {
+      "name": "Razer BlackShark V2",
+      "brand": "Razer",
+      "model": "BlackShark V2",
+      "category": "Best for competitive gaming",
+      "price_range": "$99-$129",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Highly rated for competitive gameplay."
+    },
+    {
+      "name": "Logitech G Pro X",
+      "brand": "Logitech",
+      "model": "G Pro X",
+      "category": "Best for esports",
+      "price_range": "$129-$149",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Popular among esports athletes."
+    },
+    {
+      "name": "Corsair HS80 RGB Wireless",
+      "brand": "Corsair",
+      "model": "HS80 RGB",
+      "category": "Best RGB features",
+      "price_range": "$149-$179",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Known for customizable RGB lighting."
+    },
+    {
+      "name": "Alienware AW510H",
+      "brand": "Alienware",
+      "model": "AW510H",
+      "category": "Best for comfort",
+      "price_range": "$99-$119",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Designed with user comfort in mind."
+    },
+    {
+      "name": "Creative Sound Blaster Blaze",
+      "brand": "Creative",
+      "model": "Sound Blaster Blaze",
+      "category": "Best budget",
+      "price_range": "$49-$69",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable yet performs well."
+    }
+  ]
+}

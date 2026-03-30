@@ -1,0 +1,77 @@
+{
+  "valid": false,
+  "issues": [
+    {
+      "type": "title_count_mismatch",
+      "location": "seo_strategy.title",
+      "evidence": "Title says \"2026\" but product count is 11",
+      "reason": "Title number must match product count"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best overall",
+      "reason": "Grounding category \"Best overall\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best battery life",
+      "reason": "Grounding category \"Best battery life\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best value",
+      "reason": "Grounding category \"Best value\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best budget",
+      "reason": "Grounding category \"Best budget\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best portability",
+      "reason": "Grounding category \"Best portability\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best premium",
+      "reason": "Grounding category \"Best premium\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best Chromebook",
+      "reason": "Grounding category \"Best Chromebook\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best for creative work",
+      "reason": "Grounding category \"Best for creative work\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best all-rounder",
+      "reason": "Grounding category \"Best all-rounder\" has no corresponding section in article"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "Best 2-in-1",
+      "reason": "Grounding category \"Best 2-in-1\" has no corresponding section in article"
+    },
+    {
+      "type": "seo_heading_missing",
+      "location": "writer_output.content",
+      "evidence": "Giriş",
+      "reason": "SEO heading \"Giriş\" has no matching section in content"
+    }
+  ]
+}

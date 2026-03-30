@@ -1,0 +1,33 @@
+{
+  "unverified_products_used": [],
+  "suspicious_model_names": [],
+  "normalized_matches": [],
+  "unmatched_products": [],
+  "partially_verified_products": [
+    "Apple MacBook Air 13-inch M3",
+    "Dell XPS 13 9315",
+    "HP Pavilion Aero 13",
+    "Asus Zenbook 14",
+    "Lenovo IdeaPad 3",
+    "Acer Swift 3",
+    "Microsoft Surface Laptop 5",
+    "HP Chromebook x360",
+    "Samsung Galaxy Book 3",
+    "Dell Inspiron 15",
+    "Lenovo Flex 5"
+  ],
+  "warnings": [
+    "Product \"Apple MacBook Air 13-inch M3\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"Dell XPS 13 9315\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"HP Pavilion Aero 13\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"Asus Zenbook 14\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"Lenovo IdeaPad 3\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"Acer Swift 3\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"Microsoft Surface Laptop 5\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"HP Chromebook x360\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"Samsung Galaxy Book 3\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"Dell Inspiron 15\" is verified but has no source_urls; consider adding manufacturer/retailer URLs",
+    "Product \"Lenovo Flex 5\" is verified but has no source_urls; consider adding manufacturer/retailer URLs"
+  ],
+  "passed": true
+}

@@ -1,0 +1,191 @@
+{
+  "products": [
+    {
+      "name": "Apple MacBook Air 13-inch M3",
+      "brand": "Apple",
+      "model": "MacBook Air 13-inch M3",
+      "category": "Best overall",
+      "price_range": "$999-$1299",
+      "specs": {
+        "cpu": "Apple M3",
+        "ram": "8GB/16GB",
+        "storage": "256GB/512GB SSD",
+        "display": "13.6-inch"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Current model, widely available"
+    },
+    {
+      "name": "Dell XPS 13 9315",
+      "brand": "Dell",
+      "model": "XPS 13 9315",
+      "category": "Best overall",
+      "price_range": "$949-$1399",
+      "specs": {
+        "cpu": "Intel Core i5/i7",
+        "ram": "8GB/16GB",
+        "storage": "256GB/1TB SSD",
+        "display": "13.4-inch FHD+"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-15",
+      "briefNote": "Updated model with great performance"
+    },
+    {
+      "name": "HP Pavilion Aero 13",
+      "brand": "HP",
+      "model": "Pavilion Aero 13",
+      "category": "Best battery life",
+      "price_range": "$749-$999",
+      "specs": {
+        "cpu": "AMD Ryzen 5/7",
+        "ram": "8GB/16GB",
+        "storage": "256GB/512GB SSD",
+        "display": "13.3-inch FHD"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-16",
+      "briefNote": "Impressive battery performance"
+    },
+    {
+      "name": "Asus Zenbook 14",
+      "brand": "Asus",
+      "model": "Zenbook 14",
+      "category": "Best value",
+      "price_range": "$899-$1199",
+      "specs": {
+        "cpu": "Intel Core i5/i7",
+        "ram": "8GB/16GB",
+        "storage": "256GB/1TB SSD",
+        "display": "14-inch FHD"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-14",
+      "briefNote": "Solid performance with good price-to-value ratio"
+    },
+    {
+      "name": "Lenovo IdeaPad 3",
+      "brand": "Lenovo",
+      "model": "IdeaPad 3",
+      "category": "Best budget",
+      "price_range": "$469-$699",
+      "specs": {
+        "cpu": "AMD Ryzen 5/Intel Core i5",
+        "ram": "8GB",
+        "storage": "256GB SSD",
+        "display": "15.6-inch FHD"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-17",
+      "briefNote": "Affordable with decent specs for students"
+    },
+    {
+      "name": "Acer Swift 3",
+      "brand": "Acer",
+      "model": "Swift 3",
+      "category": "Best portability",
+      "price_range": "$699-$999",
+      "specs": {
+        "cpu": "AMD Ryzen 5/7 or Intel Core i5/i7",
+        "ram": "8GB/16GB",
+        "storage": "256GB/1TB SSD",
+        "display": "13.5-inch"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-18",
+      "briefNote": "Lightweight and easy to carry"
+    },
+    {
+      "name": "Microsoft Surface Laptop 5",
+      "brand": "Microsoft",
+      "model": "Surface Laptop 5",
+      "category": "Best premium",
+      "price_range": "$999-$1899",
+      "specs": {
+        "cpu": "Intel Core i5/i7",
+        "ram": "8GB/16GB",
+        "storage": "256GB/1TB SSD",
+        "display": "13.5-inch or 15-inch"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-19",
+      "briefNote": "Premium design with excellent specs"
+    },
+    {
+      "name": "HP Chromebook x360",
+      "brand": "HP",
+      "model": "Chromebook x360",
+      "category": "Best Chromebook",
+      "price_range": "$399-$699",
+      "specs": {
+        "cpu": "Intel Celeron/Core i3",
+        "ram": "4GB/8GB",
+        "storage": "64GB/128GB eMMC",
+        "display": "14-inch"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-20",
+      "briefNote": "Great for web-based tasks"
+    },
+    {
+      "name": "Samsung Galaxy Book 3",
+      "brand": "Samsung",
+      "model": "Galaxy Book 3",
+      "category": "Best for creative work",
+      "price_range": "$999-$1499",
+      "specs": {
+        "cpu": "Intel Core i5/i7",
+        "ram": "8GB/16GB",
+        "storage": "256GB/1TB SSD",
+        "display": "15.6-inch FHD"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-21",
+      "briefNote": "Designed for multimedia creators"
+    },
+    {
+      "name": "Dell Inspiron 15",
+      "brand": "Dell",
+      "model": "Inspiron 15",
+      "category": "Best all-rounder",
+      "price_range": "$549-$899",
+      "specs": {
+        "cpu": "Intel Core i5",
+        "ram": "8GB",
+        "storage": "256GB/512GB SSD",
+        "display": "15.6-inch FHD"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-22",
+      "briefNote": "Versatile laptop for variety of tasks"
+    },
+    {
+      "name": "Lenovo Flex 5",
+      "brand": "Lenovo",
+      "model": "Flex 5",
+      "category": "Best 2-in-1",
+      "price_range": "$599-$799",
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "8GB",
+        "storage": "256GB/512GB SSD",
+        "display": "14-inch"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-23",
+      "briefNote": "2-in-1 design for versatility"
+    }
+  ]
+}

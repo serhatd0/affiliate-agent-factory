@@ -1,0 +1,152 @@
+{
+  "products": [
+    {
+      "name": "Corsair K95 RGB Platinum Mechanical Gaming Keyboard",
+      "brand": "Corsair",
+      "model": "K95 RGB Platinum",
+      "category": "Best overall",
+      "price_range": "$199.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.corsair.com/us/en/Categories/Products/Gaming-Keyboards/K95-RGB-Platinum-Mechanical-Gaming-Keyboard/p/CH-9110010-NA"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01N5V5XGJ",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Highly rated mechanical keyboard for gaming with advanced features."
+    },
+    {
+      "name": "Razer Huntsman Elite Gaming Keyboard",
+      "brand": "Razer",
+      "model": "Huntsman Elite",
+      "category": "Best premium",
+      "price_range": "$199.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.razer.com/gaming-keyboards/razer-huntsman-elite"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07B4CQ46L",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Offers fast response time with customizable RGB lighting."
+    },
+    {
+      "name": "Logitech G Pro X Mechanical Gaming Keyboard",
+      "brand": "Logitech",
+      "model": "G Pro X",
+      "category": "Best for portability",
+      "price_range": "$149.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.logitechg.com/en-us/products/gaming-keyboards/pro-x-mechanical-gaming-keyboard.920-009229.html"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07ZGNLZ5M",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Ideal for gamers on the go with excellent performance."
+    },
+    {
+      "name": "HyperX Alloy Elite 2 Mechanical Gaming Keyboard",
+      "brand": "HyperX",
+      "model": "Alloy Elite 2",
+      "category": "Best value",
+      "price_range": "$99.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.hyperxgaming.com/unitedstates/us/alloy-elite-2-mechanical-gaming-keyboard"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08HQR4C6Y",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Budget-friendly with great build quality and features."
+    },
+    {
+      "name": "SteelSeries Apex Pro Mechanical Gaming Keyboard",
+      "brand": "SteelSeries",
+      "model": "Apex Pro",
+      "category": "Best customization options",
+      "price_range": "$199.99",
+      "specs": {},
+      "source_urls": [
+        "https://steelseries.com/gaming-keyboards/apex-pro"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07W8K8PHX",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Unique adjustable switches for personalized keystroke feel."
+    },
+    {
+      "name": "Razer BlackWidow V3 Mechanical Gaming Keyboard",
+      "brand": "Razer",
+      "model": "BlackWidow V3",
+      "category": "Best RGB lighting",
+      "price_range": "$139.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.razer.com/gaming-keyboards/razer-blackwidow-v3"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08FZKLZ1K",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Known for vibrant RGB and a solid typing experience."
+    },
+    {
+      "name": "Cooler Master MK730 Tenkeyless Mechanical Gaming Keyboard",
+      "brand": "Cooler Master",
+      "model": "MK730",
+      "category": "Best tenkeyless",
+      "price_range": "$109.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.coolermaster.com/catalog/peripherals/keyboards/mk730-mechanical-gaming-keyboard/"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07FJZC3CC",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Compact design perfect for limited desk space."
+    },
+    {
+      "name": "Logitech G915 TKL Wireless Mechanical Gaming Keyboard",
+      "brand": "Logitech",
+      "model": "G915 TKL",
+      "category": "Best wireless option",
+      "price_range": "$229.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.logitechg.com/en-us/products/gaming-keyboards/g915-tkl-wireless-mechanical-gaming-keyboard.920-009226.html"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07ZJ5KT91",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Excellent wireless performance with customizable features."
+    },
+    {
+      "name": "Asus ROG Strix Scope RX Mechanical Gaming Keyboard",
+      "brand": "Asus",
+      "model": "ROG Strix Scope RX",
+      "category": "Best for FPS gaming",
+      "price_range": "$139.99",
+      "specs": {},
+      "source_urls": [
+        "https://rog.asus.com/keyboards/rog-strix-scope-rx/"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07T9VFQ6Q",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Designed for FPS games, offering a wide performance range."
+    },
+    {
+      "name": "EPOMAKER X Aula F75 MAX Wireless Mechanical Keyboard",
+      "brand": "EPOMAKER",
+      "model": "F75 MAX",
+      "category": "Best budget wireless",
+      "price_range": "$79.99",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.amazon.com/gp/aw/d/B0DPWX3WTL/?_encoding=UTF8&pd_rd_plhdr=t",
+      "verified": true,
+      "verified_at": "2026-03-01",
+      "briefNote": "Affordable wireless keyboard with decent performance and features."
+    }
+  ]
+}

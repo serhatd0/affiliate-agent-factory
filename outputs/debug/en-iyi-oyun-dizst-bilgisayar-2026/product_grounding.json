@@ -1,0 +1,176 @@
+{
+  "products": [
+    {
+      "name": "HP Omen 16-AP0014NT",
+      "brand": "HP",
+      "model": "Omen 16-AP0014NT",
+      "category": "Best overall",
+      "price_range": "$1,499-$1,799",
+      "specs": {
+        "cpu": "AMD Ryzen 9 8940HX",
+        "ram": "32GB",
+        "storage": "2TB SSD",
+        "display": "16-inch WQXGA 240Hz"
+      },
+      "source_urls": [
+        "https://www.hepsiburada.com/hp-omen-16-ap0014nt-c12cjea-nvidia-geforce-8gb-rtx-5070-ryzen-9-8940hx-32gb-ram-2tb-ssd-16-inc-wqxga-240hz-p-HBCV00009SA0G2?magaza=GpnTeknoloji"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Current model, widely available"
+    },
+    {
+      "name": "Alienware X17 R2",
+      "brand": "Dell",
+      "model": "X17 R2",
+      "category": "Best premium",
+      "price_range": "$2,199-$2,999",
+      "specs": {
+        "cpu": "Intel Core i9-12900HK",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "display": "17.3-inch QHD 360Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Multiple configurations available"
+    },
+    {
+      "name": "ASUS ROG Zephyrus G14",
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G14",
+      "category": "Best for portability",
+      "price_range": "$1,399-$1,899",
+      "specs": {
+        "cpu": "AMD Ryzen 9 7940HS",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "display": "14-inch QHD 165Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Lightweight yet powerful"
+    },
+    {
+      "name": "MSI Raider GE78",
+      "brand": "MSI",
+      "model": "Raider GE78",
+      "category": "Best value",
+      "price_range": "$1,799-$2,199",
+      "specs": {
+        "cpu": "Intel Core i7-13700H",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "display": "17.3-inch FHD 240Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great performance for price"
+    },
+    {
+      "name": "Lenovo Legion 5 Pro",
+      "brand": "Lenovo",
+      "model": "Legion 5 Pro",
+      "category": "Best gaming experience",
+      "price_range": "$1,299-$1,699",
+      "specs": {
+        "cpu": "AMD Ryzen 7 5800H",
+        "ram": "16GB",
+        "storage": "512GB SSD",
+        "display": "16-inch QHD 165Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Excellent for competitive gaming"
+    },
+    {
+      "name": "Razer Blade 15",
+      "brand": "Razer",
+      "model": "Blade 15",
+      "category": "Best battery life",
+      "price_range": "$1,799-$2,499",
+      "specs": {
+        "cpu": "Intel Core i7-12800H",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "display": "15.6-inch QHD 240Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "High-end laptop with long battery life"
+    },
+    {
+      "name": "Acer Nitro 5",
+      "brand": "Acer",
+      "model": "Nitro 5",
+      "category": "Best budget",
+      "price_range": "$799-$1,199",
+      "specs": {
+        "cpu": "Intel Core i5-12500H",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "display": "15.6-inch FHD 144Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable gaming option"
+    },
+    {
+      "name": "Gigabyte AORUS 15",
+      "brand": "Gigabyte",
+      "model": "AORUS 15",
+      "category": "Best for creative work",
+      "price_range": "$1,899-$2,399",
+      "specs": {
+        "cpu": "Intel Core i7-13700H",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "display": "15.6-inch UHD 240Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Powerful for gaming and creative tasks"
+    },
+    {
+      "name": "HP Pavilion Gaming Laptop 15",
+      "brand": "HP",
+      "model": "Pavilion Gaming 15",
+      "category": "Best casual gaming",
+      "price_range": "$999-$1,299",
+      "specs": {
+        "cpu": "AMD Ryzen 5 5600H",
+        "ram": "16GB",
+        "storage": "512GB SSD",
+        "display": "15.6-inch FHD 144Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Good entry-level gaming option"
+    },
+    {
+      "name": "Dell G15",
+      "brand": "Dell",
+      "model": "G15",
+      "category": "Best for first-time gamers",
+      "price_range": "$849-$1,199",
+      "specs": {
+        "cpu": "Intel Core i5-12500H",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "display": "15.6-inch FHD 120Hz"
+      },
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Ideal for beginners"
+    }
+  ]
+}

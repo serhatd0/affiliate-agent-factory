@@ -1,0 +1,23 @@
+{
+  "allowed": false,
+  "reason": "Review not approved",
+  "details": [
+    "review_output.approved is not true"
+  ],
+  "groundingAudit": {
+    "unverified_products_used": [],
+    "suspicious_model_names": [],
+    "normalized_matches": [
+      {
+        "article_product": "Samsung VC07R302MVP/TR Toz Torbasız Elektrikli Süpürge",
+        "grounded_product": "Samsung Samsung VC07R302MVP/TR Toz Torbasız Elektrikli Süpürge,"
+      }
+    ],
+    "unmatched_products": [],
+    "partially_verified_products": [],
+    "warnings": [
+      "Product name normalized: \"Samsung VC07R302MVP/TR Toz Torbasız Elektrikli Süpürge\" matched grounded \"Samsung Samsung VC07R302MVP/TR Toz Torbasız Elektrikli Süpürge,\""
+    ],
+    "passed": true
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "products": [
+    {
+      "name": "HyperX Cloud III",
+      "brand": "HyperX",
+      "model": "Cloud III",
+      "category": "Best overall",
+      "price_range": "$99-$129",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.hepsiburada.com/hyperx-cloud-iii-kirmizi-siyah-kablolu-oyuncu-kulakligi-727a9aa-p-HBCV00004P17DG?magaza=Hepsiburada",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Latest model with excellent reviews"
+    },
+    {
+      "name": "SteelSeries Arctis Nova Pro",
+      "brand": "SteelSeries",
+      "model": "Arctis Nova Pro",
+      "category": "Best premium",
+      "price_range": "$249-$299",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Top-rated gaming headset with versatile performance"
+    },
+    {
+      "name": "Razer Kraken V3 Pro",
+      "brand": "Razer",
+      "model": "Kraken V3 Pro",
+      "category": "Best for comfort",
+      "price_range": "$169-$199",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Famous for comfort and sound quality"
+    },
+    {
+      "name": "Logitech G Pro X",
+      "brand": "Logitech",
+      "model": "G Pro X",
+      "category": "Best value",
+      "price_range": "$129-$159",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable option with professional quality"
+    },
+    {
+      "name": "Corsair Virtuoso RGB Wireless XT",
+      "brand": "Corsair",
+      "model": "Virtuoso RGB Wireless XT",
+      "category": "Best wireless",
+      "price_range": "$199-$229",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "High-quality wireless gaming headset"
+    },
+    {
+      "name": "Asus ROG Delta S",
+      "brand": "Asus",
+      "model": "ROG Delta S",
+      "category": "Best for esports",
+      "price_range": "$149-$179",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Built for competitive gamers with precision audio"
+    },
+    {
+      "name": "Turtle Beach Stealth 700 Gen 2",
+      "brand": "Turtle Beach",
+      "model": "Stealth 700 Gen 2",
+      "category": "Best battery life",
+      "price_range": "$149-$199",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Up to 20 hours of battery life"
+    },
+    {
+      "name": "HyperX Cloud Stinger 2",
+      "brand": "HyperX",
+      "model": "Cloud Stinger 2",
+      "category": "Best budget",
+      "price_range": "$49-$69",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great entry-level headset with good performance"
+    },
+    {
+      "name": "Razer BlackShark V2",
+      "brand": "Razer",
+      "model": "BlackShark V2",
+      "category": "Best for mic quality",
+      "price_range": "$99-$129",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Renowned for exceptional microphone quality"
+    },
+    {
+      "name": "EPOS Sennheiser GSP 670",
+      "brand": "EPOS",
+      "model": "GSP 670",
+      "category": "Best for sound isolation",
+      "price_range": "$279-$299",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Provides excellent sound isolation for competitive play"
+    }
+  ]
+}

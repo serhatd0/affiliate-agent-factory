@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["contentAngle", "topicsToCover", "readerQuestions", "comparisonDimensions", "toneAndAudience", "sourcesToCite", "summary"],
+  "properties": {
+    "contentAngle": { "type": "string" },
+    "topicsToCover": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "readerQuestions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "comparisonDimensions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "toneAndAudience": { "type": "string" },
+    "sourcesToCite": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "summary": { "type": "string" }
+  }
+}

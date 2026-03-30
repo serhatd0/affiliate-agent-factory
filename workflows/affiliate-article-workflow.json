@@ -1,0 +1,88 @@
+{
+  "name": "affiliate-article",
+  "steps": [
+    {
+      "id": "research",
+      "agent": "researcher",
+      "inputs": {
+        "keyword": "keyword",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "seo_strategy",
+      "agent": "seo-strategist",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "research",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "content_cluster",
+      "agent": "content-cluster",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "research",
+        "seo_output": "seo_strategy",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "product_grounding",
+      "agent": "product-grounder",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "research",
+        "seo_output": "seo_strategy",
+        "affiliate_links": "affiliate_links",
+        "allowed_product_names": "allowed_product_names",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "writing",
+      "agent": "writer",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "research",
+        "seo_output": "seo_strategy",
+        "product_candidates": "product_grounding",
+        "product_grounding_output": "product_grounding",
+        "affiliate_links": "affiliate_links",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "review",
+      "agent": "reviewer",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "research",
+        "seo_output": "seo_strategy",
+        "product_grounding": "product_grounding",
+        "writer_output": "writing",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    },
+    {
+      "id": "publishing_package",
+      "agent": "publisher",
+      "inputs": {
+        "keyword": "keyword",
+        "research_output": "research",
+        "seo_output": "seo_strategy",
+        "writer_output": "writing",
+        "review_output": "review",
+        "currentYear": "currentYear",
+        "locale_config": "locale_config"
+      }
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "products": [
+    {
+      "name": "ASUS ROG Strix Scar 16",
+      "brand": "ASUS",
+      "model": "ROG Strix Scar 16",
+      "category": "Best overall",
+      "price_range": "$2,499",
+      "specs": {
+        "cpu": "Intel Core i9-13980HX",
+        "ram": "32GB",
+        "storage": "2TB SSD",
+        "display": "16-inch QHD 240Hz"
+      },
+      "source_urls": [
+        "https://rog.asus.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "High-end gaming laptop with impressive specs."
+    },
+    {
+      "name": "Acer Predator Helios 16",
+      "brand": "Acer",
+      "model": "Predator Helios 16",
+      "category": "Best for gaming performance",
+      "price_range": "$1,799",
+      "specs": {
+        "cpu": "Intel Core i7-13700HX",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "display": "16-inch FHD 165Hz"
+      },
+      "source_urls": [
+        "https://www.acer.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Excellent performance at a competitive price."
+    },
+    {
+      "name": "Razer Blade 16",
+      "brand": "Razer",
+      "model": "Blade 16",
+      "category": "Best premium laptop",
+      "price_range": "$3,299",
+      "specs": {
+        "cpu": "Intel Core i9-13900H",
+        "ram": "32GB",
+        "storage": "2TB SSD",
+        "display": "16-inch 4K 120Hz"
+      },
+      "source_urls": [
+        "https://www.razer.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "High-end build quality and performance."
+    },
+    {
+      "name": "Dell G15",
+      "brand": "Dell",
+      "model": "G15 5511",
+      "category": "Best budget gaming laptop",
+      "price_range": "$1,199",
+      "specs": {
+        "cpu": "Intel Core i5-12500H",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "display": "15.6-inch FHD 120Hz"
+      },
+      "source_urls": [
+        "https://www.dell.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable option with solid performance."
+    },
+    {
+      "name": "HP Omen 16",
+      "brand": "HP",
+      "model": "Omen 16-AP0014NT",
+      "category": "Best value",
+      "price_range": "$1,699",
+      "specs": {
+        "cpu": "AMD Ryzen 9 7940HS",
+        "ram": "32GB",
+        "storage": "2TB SSD",
+        "display": "16-inch WQXGA 240Hz"
+      },
+      "source_urls": [],
+      "affiliate_url": "https://www.hepsiburada.com/hp-omen-16-ap0014nt-c12cjea-nvidia-geforce-8gb-rtx-5070-ryzen-9-8940hx-32gb-ram-2tb-ssd-16-inc-wqxga-240hz-p-HBCV00009SA0G2?magaza=GpnTeknoloji",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great specs for the price."
+    },
+    {
+      "name": "Lenovo Legion 5 Pro",
+      "brand": "Lenovo",
+      "model": "Legion 5 Pro 16ACH6H",
+      "category": "Best cooling solutions",
+      "price_range": "$1,499",
+      "specs": {
+        "cpu": "AMD Ryzen 7 5800H",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "display": "16-inch QHD 165Hz"
+      },
+      "source_urls": [
+        "https://www.lenovo.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Known for effective thermal management."
+    },
+    {
+      "name": "Gigabyte AORUS 15",
+      "brand": "Gigabyte",
+      "model": "AORUS 15 XE4",
+      "category": "Best for creative work",
+      "price_range": "$2,099",
+      "specs": {
+        "cpu": "Intel Core i7-12700H",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "display": "15.6-inch QHD 240Hz"
+      },
+      "source_urls": [
+        "https://www.gigabyte.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Good for both gaming and content creation."
+    },
+    {
+      "name": "MSI Stealth 15M",
+      "brand": "MSI",
+      "model": "Stealth 15M A11UEK",
+      "category": "Best portability",
+      "price_range": "$1,799",
+      "specs": {
+        "cpu": "Intel Core i7-11375H",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "display": "15.6-inch FHD 144Hz"
+      },
+      "source_urls": [
+        "https://www.msi.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Slim design and lightweight for travel."
+    },
+    {
+      "name": "Samsung Galaxy Book Odyssey",
+      "brand": "Samsung",
+      "model": "Galaxy Book Odyssey",
+      "category": "Best for gaming and productivity",
+      "price_range": "$1,499",
+      "specs": {
+        "cpu": "Intel Core i7-11600H",
+        "ram": "16GB",
+        "storage": "512GB SSD",
+        "display": "15.6-inch FHD"
+      },
+      "source_urls": [
+        "https://www.samsung.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Versatile laptop suitable for gaming and work."
+    },
+    {
+      "name": "Alienware x17 R2",
+      "brand": "Dell",
+      "model": "Alienware x17 R2",
+      "category": "Best ultra-premium",
+      "price_range": "$3,499",
+      "specs": {
+        "cpu": "Intel Core i9-12900HK",
+        "ram": "64GB",
+        "storage": "4TB SSD",
+        "display": "17.3-inch UHD 360Hz"
+      },
+      "source_urls": [
+        "https://www.dell.com/"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/default",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Top-tier gaming performance and features."
+    }
+  ]
+}

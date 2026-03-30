@@ -1,0 +1,14 @@
+{
+  "score": 85,
+  "feedback": [
+    "The article is well-structured and informative about modern home appliances."
+  ],
+  "suggestions": [
+    "Consider adding more products for a comprehensive list.",
+    "Include links to external reviews for further validation."
+  ],
+  "approved": true,
+  "rejectionReasons": [],
+  "critical_issues": [],
+  "required_fixes_before_publish": []
+}

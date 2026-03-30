@@ -1,0 +1,17 @@
+{
+  "valid": false,
+  "issues": [
+    {
+      "type": "title_count_mismatch",
+      "location": "seo_strategy.title",
+      "evidence": "Title says \"2026\" but product count is 1",
+      "reason": "Title number must match product count"
+    },
+    {
+      "type": "category_no_section",
+      "location": "writer_output.content",
+      "evidence": "General",
+      "reason": "Grounding category \"General\" has no corresponding section in article"
+    }
+  ]
+}

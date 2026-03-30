@@ -1,0 +1,154 @@
+{
+  "products": [
+    {
+      "name": "EPOMAKER X Aula F75 MAX Wireless Mechanical Keyboard",
+      "brand": "EPOMAKER",
+      "model": "F75 MAX",
+      "category": "Best overall",
+      "price_range": "$109.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/gp/aw/d/B0DPWX3WTL/"
+      ],
+      "affiliate_url": "https://www.amazon.com/gp/aw/d/B0DPWX3WTL/",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Popular model with good reviews and features."
+    },
+    {
+      "name": "Logitech G Pro X",
+      "brand": "Logitech",
+      "model": "G Pro X",
+      "category": "Best for gaming",
+      "price_range": "$149.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07W9Z8P5K"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07W9Z8P5K",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Known for customizable switches and competitive performance."
+    },
+    {
+      "name": "Razer Huntsman Mini",
+      "brand": "Razer",
+      "model": "Huntsman Mini",
+      "category": "Best compact",
+      "price_range": "$119.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B08FJGJ3MN"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08FJGJ3MN",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Compact keyboard with Razer's opto-mechanical switches."
+    },
+    {
+      "name": "SteelSeries Apex Pro",
+      "brand": "SteelSeries",
+      "model": "Apex Pro",
+      "category": "Best adjustable",
+      "price_range": "$199.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07L6PKVQW"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07L6PKVQW",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Features adjustable actuation switches for a customized experience."
+    },
+    {
+      "name": "Corsair K60 RGB PRO",
+      "brand": "Corsair",
+      "model": "K60 RGB PRO",
+      "category": "Best build quality",
+      "price_range": "$129.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B08PP7N2RJ"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08PP7N2RJ",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Robust construction with dynamic RGB lighting."
+    },
+    {
+      "name": "Keychron K6",
+      "brand": "Keychron",
+      "model": "K6",
+      "category": "Best for Mac users",
+      "price_range": "$74.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B08F7TZN8L"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08F7TZN8L",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Wireless and compatible with both Mac and Windows."
+    },
+    {
+      "name": "Ducky One 2 Mini",
+      "brand": "Ducky",
+      "model": "One 2 Mini",
+      "category": "Best for portability",
+      "price_range": "$109.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07CJKD3CD"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07CJKD3CD",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Highly portable 60% keyboard favored by gamers."
+    },
+    {
+      "name": "Anne Pro 2",
+      "brand": "Anne Pro",
+      "model": "2",
+      "category": "Best budget",
+      "price_range": "$89.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07K8PLK51"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07K8PLK51",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable wireless keyboard with solid features."
+    },
+    {
+      "name": "HyperX Alloy FPS Pro",
+      "brand": "HyperX",
+      "model": "Alloy FPS Pro",
+      "category": "Best for FPS games",
+      "price_range": "$89.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B075FDF3T2"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B075FDF3T2",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Compact and durable, ideal for competitive gaming."
+    },
+    {
+      "name": "Razer BlackWidow Lite",
+      "brand": "Razer",
+      "model": "BlackWidow Lite",
+      "category": "Best office use",
+      "price_range": "$99.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07B9V8Y7B"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07B9V8Y7B",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Designed for office settings with quieter switches."
+    }
+  ]
+}

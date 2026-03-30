@@ -1,0 +1,136 @@
+{
+  "products": [
+    {
+      "name": "Çizgi Triko Erkek Kalın Örgü Triko Hırka Düğmeli ve Fermuarlı Cepli",
+      "brand": "Çizgi Triko",
+      "model": "5248M",
+      "category": "Best overall",
+      "price_range": "$50-$70",
+      "specs": {},
+      "source_urls": [
+        "https://www.hepsiburada.com/erkek-kalin-orgu-triko-hirka-dugmeli-ve-fermuarli-cepli-klasik-kalip-5248m-p-HBCV0000A71IMI?magaza=%C3%87izgi%20Triko"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/erkek-kalin-orgu-triko-hirka-dugmeli-ve-fermuarli-cepli-klasik-kalip-5248m-p-HBCV0000A71IMI?magaza=%C3%87izgi%20Triko",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Current popular model"
+    },
+    {
+      "name": "Mavi Erkek Triko Hırka",
+      "brand": "Mavi",
+      "model": "Mavi Men Cardigan 2026",
+      "category": "Best budget",
+      "price_range": "$40-$60",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.mavi.com.tr/erkek-hirka",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable option with good quality"
+    },
+    {
+      "name": "Koton Erkek Triko Hırka",
+      "brand": "Koton",
+      "model": "Koton Men Cardigan",
+      "category": "Best value",
+      "price_range": "$35-$55",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.koton.com.tr/erkek-hirka",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Solid value for stylish basics"
+    },
+    {
+      "name": "LC Waikiki Erkek Triko Hırka",
+      "brand": "LC Waikiki",
+      "model": "LCW Men’s Cardigan",
+      "category": "Best premium",
+      "price_range": "$80-$100",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.lcwaikiki.com",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Stylish yet upscale cardigan option"
+    },
+    {
+      "name": "H&M Erkek Triko Hırka",
+      "brand": "H&M",
+      "model": "H&M Men Cardigan",
+      "category": "Trendy design",
+      "price_range": "$60-$90",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www2.hm.com",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Modern styles with trendy cuts"
+    },
+    {
+      "name": "Defacto Erkek Triko Hırka",
+      "brand": "Defacto",
+      "model": "Defacto Men Cardigan",
+      "category": "Most versatile",
+      "price_range": "$45-$75",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.defacto.com.tr",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great for various styling options"
+    },
+    {
+      "name": "Boyner Erkek Triko Hırka",
+      "brand": "Boyner",
+      "model": "Boyner Men’s Cardigan",
+      "category": "Best craftsmanship",
+      "price_range": "$70-$110",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.boyner.com.tr",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "High-quality materials with artisan touch"
+    },
+    {
+      "name": "Nike Erkek Triko Hırka",
+      "brand": "Nike",
+      "model": "Nike Men Cardigan",
+      "category": "Best sporty style",
+      "price_range": "$90-$120",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.nike.com/tr",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Best for men who prefer sporty looks"
+    },
+    {
+      "name": "Adidas Erkek Triko Hırka",
+      "brand": "Adidas",
+      "model": "Adidas Men Cardigan",
+      "category": "Best for outdoor",
+      "price_range": "$85-$115",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://www.adidas.com.tr",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Ideal for outdoor activities with style"
+    },
+    {
+      "name": "Mango Erkek Triko Hırka",
+      "brand": "Mango",
+      "model": "Mango Men Cardigan",
+      "category": "Best classic style",
+      "price_range": "$70-$100",
+      "specs": {},
+      "source_urls": [],
+      "affiliate_url": "https://shop.mango.com/tr",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Timeless design suitable for all occasions"
+    }
+  ]
+}

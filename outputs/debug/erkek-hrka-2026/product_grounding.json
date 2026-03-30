@@ -1,0 +1,122 @@
+{
+  "products": [
+    {
+      "name": "Erkek Kalın Örgü Triko Hırka Düğmeli ve Fermuarlı Cepli",
+      "brand": "Çizgi Triko",
+      "model": "5248m",
+      "category": "Best overall",
+      "price_range": "₺250 - ₺400",
+      "specs": {},
+      "source_urls": [
+        "https://www.hepsiburada.com/erkek-kalin-orgu-triko-hirka-dugmeli-ve-fermuarli-cepli-klasik-kalip-5248m-p-HBCV0000A71IMI?magaza=%C3%87izgi%20Triko"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Current model, widely available"
+    },
+    {
+      "name": "Erkek Düz Basic Hırka",
+      "brand": "Mavi",
+      "model": "BasicHırka",
+      "category": "Best budget",
+      "price_range": "₺150 - ₺250",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Reliable and affordable option"
+    },
+    {
+      "name": "Erkek Yün Hırka",
+      "brand": "Koton",
+      "model": "YunHirko",
+      "category": "Best premium",
+      "price_range": "₺400 - ₺600",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "High-quality wool cardigan"
+    },
+    {
+      "name": "Erkek Kapüşonlu Hırka",
+      "brand": "Defacto",
+      "model": "KapiHirko",
+      "category": "Best for casual wear",
+      "price_range": "₺200 - ₺300",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Comfortable hoodie style cardigan"
+    },
+    {
+      "name": "Erkek Dokuma Hırka",
+      "brand": "LC Waikiki",
+      "model": "DokumaHirko",
+      "category": "Best sportswear",
+      "price_range": "₺180 - ₺280",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great for active lifestyles"
+    },
+    {
+      "name": "Katlanabilir Erkek Hırka",
+      "brand": "Puma",
+      "model": "KatlanabilirHirko",
+      "category": "Best for travel",
+      "price_range": "₺300 - ₺500",
+      "specs": {},
+      "source_urls": [],
+      "verified": false,
+      "briefNote": "Travel-friendly, yet to confirm widespread availability"
+    },
+    {
+      "name": "Erkek Sıcak Hırka",
+      "brand": "Tmark",
+      "model": "SicakHirko",
+      "category": "Best for winter",
+      "price_range": "₺230 - ₺400",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Ideal for colder seasons"
+    },
+    {
+      "name": "Düğmeli Hırka",
+      "brand": "Nike",
+      "model": "DugmeliHirko",
+      "category": "Best for layering",
+      "price_range": "₺320 - ₺540",
+      "specs": {},
+      "source_urls": [],
+      "verified": false,
+      "briefNote": "Stylish layering piece, under verification"
+    },
+    {
+      "name": "Erkek V Yaka Hırka",
+      "brand": "Zara",
+      "model": "VYakaHirko",
+      "category": "Best classic style",
+      "price_range": "₺350 - ₺500",
+      "specs": {},
+      "source_urls": [],
+      "verified": false,
+      "briefNote": "Classic look, confirmation pending"
+    },
+    {
+      "name": "Erkek Pamuklu Düşük Hırka",
+      "brand": "Benetton",
+      "model": "PamukluDusukHirko",
+      "category": "Best value",
+      "price_range": "₺250 - ₺360",
+      "specs": {},
+      "source_urls": [],
+      "verified": false,
+      "briefNote": "Great value but still needs verification"
+    }
+  ]
+}

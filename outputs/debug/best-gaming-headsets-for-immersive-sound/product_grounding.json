@@ -1,0 +1,103 @@
+{
+  "products": [
+    {
+      "name": "HyperX Cloud III Kırmızı Siyah Kablolu Oyuncu Kulaklığı",
+      "brand": "HyperX",
+      "model": "Cloud III",
+      "category": "Best overall",
+      "price_range": "$99-$119",
+      "specs": {},
+      "source_urls": [
+        "https://www.hyperxgaming.com/en/headsets/cloud-iii"
+      ],
+      "affiliate_url": "https://www.hepsiburada.com/hyperx-cloud-iii-kirmizi-siyah-kablolu-oyuncu-kulakligi-727a9aa-p-HBCV00004P17DG?magaza=Hepsiburada",
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Offers excellent audio quality and comfort."
+    },
+    {
+      "name": "SteelSeries Arctis Pro",
+      "brand": "SteelSeries",
+      "model": "Arctis Pro",
+      "category": "Best high-end",
+      "price_range": "$199-$249",
+      "specs": {},
+      "source_urls": [
+        "https://steelseries.com/gaming-headsets/arctis-pro"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Designed for audiophiles with high-res audio."
+    },
+    {
+      "name": "Razer BlackShark V2",
+      "brand": "Razer",
+      "model": "BlackShark V2",
+      "category": "Best value",
+      "price_range": "$99-$129",
+      "specs": {},
+      "source_urls": [
+        "https://www.razer.com/pc/gaming-headsets/razer-blackshark-v2"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Combines value with high audio quality features."
+    },
+    {
+      "name": "Logitech G Pro X",
+      "brand": "Logitech",
+      "model": "G Pro X",
+      "category": "Best for esports",
+      "price_range": "$129-$149",
+      "specs": {},
+      "source_urls": [
+        "https://www.logitechg.com/en-us/products/gaming-audio/gpro-x-gaming-headset.html"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Preferred by professional gamers for its sound clarity."
+    },
+    {
+      "name": "Corsair Virtuoso RGB Wireless",
+      "brand": "Corsair",
+      "model": "Virtuoso RGB Wireless",
+      "category": "Best wireless",
+      "price_range": "$179-$199",
+      "specs": {},
+      "source_urls": [
+        "https://www.corsair.com/us/en/Categories/Products/Gaming-Headsets/Wireless-Gaming-Headsets/Virtuoso-RGB-Wireless-Gaming-Headset/p/CA-9011210-NA"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Excellent wireless performance with high-fidelity sound."
+    },
+    {
+      "name": "Sennheiser GSP 670",
+      "brand": "Sennheiser",
+      "model": "GSP 670",
+      "category": "Best premium",
+      "price_range": "$299-$349",
+      "specs": {},
+      "source_urls": [
+        "https://en-us.sennheiser.com/gsp-670"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Premium headset with excellent sound and comfort."
+    },
+    {
+      "name": "ASUS ROG Delta S",
+      "brand": "ASUS",
+      "model": "ROG Delta S",
+      "category": "Best compact",
+      "price_range": "$149-$179",
+      "specs": {},
+      "source_urls": [
+        "https://rog.asus.com/headsets-audio/headsets/rog-delta-s-model/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Compact design without compromising on audio quality."
+    }
+  ]
+}

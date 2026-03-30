@@ -1,0 +1,144 @@
+{
+  "products": [
+    {
+      "name": "EPOMAKER X Aula F75 MAX Wireless Mechanical Keyboard",
+      "brand": "EPOMAKER",
+      "model": "F75 MAX",
+      "category": "Best overall",
+      "price_range": "$79.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/gp/aw/d/B0DPWX3WTL"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Stylish design, great battery life."
+    },
+    {
+      "name": "Logitech G613 Wireless Mechanical Gaming Keyboard",
+      "brand": "Logitech",
+      "model": "G613",
+      "category": "Best for gaming",
+      "price_range": "$99.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07D1TL2Z1"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Combines performance with long battery life."
+    },
+    {
+      "name": "Keychron K8 Wireless Mechanical Keyboard",
+      "brand": "Keychron",
+      "model": "K8",
+      "category": "Best value",
+      "price_range": "$79.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B08DPLRLWV"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Versatile and well-reviewed. Ideal for Mac and Windows."
+    },
+    {
+      "name": "Razer BlackWidow V3 Pro Wireless Mechanical Gaming Keyboard",
+      "brand": "Razer",
+      "model": "BlackWidow V3 Pro",
+      "category": "Best premium",
+      "price_range": "$99.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B08F95J7M2"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "High-performance features with excellent customization."
+    },
+    {
+      "name": "SteelSeries Apex Pro Wireless Mechanical Keyboard",
+      "brand": "SteelSeries",
+      "model": "Apex Pro",
+      "category": "Best build quality",
+      "price_range": "$99.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07ZQ1MH3S"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Exceptional actuation customization."
+    },
+    {
+      "name": "Corsair K63 Wireless Mechanical Gaming Keyboard",
+      "brand": "Corsair",
+      "model": "K63",
+      "category": "Best for portability",
+      "price_range": "$89.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B0785HVF6N"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Compact and lightweight gaming keyboard."
+    },
+    {
+      "name": "Anne Pro 2 Wireless Mechanical Keyboard",
+      "brand": "Anne Pro",
+      "model": "2",
+      "category": "Best minimalist",
+      "price_range": "$89.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B08D38H6QZ"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Highly portable with RGB lighting."
+    },
+    {
+      "name": "HyperX Alloy FPS Pro Wireless Mechanical Keyboard",
+      "brand": "HyperX",
+      "model": "Alloy FPS Pro",
+      "category": "Best for FPS gamers",
+      "price_range": "$99.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07X5VR4RQ"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Designed for esports and competitive gaming."
+    },
+    {
+      "name": "Ducky One 2 Mini Wireless Mechanical Keyboard",
+      "brand": "Ducky",
+      "model": "One 2 Mini",
+      "category": "Best compact layout",
+      "price_range": "$89.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B07FQHVY9V"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great for minimal desk setups."
+    },
+    {
+      "name": "Redragon K596 Wireless Mechanical Gaming Keyboard",
+      "brand": "Redragon",
+      "model": "K596",
+      "category": "Best for budget gamers",
+      "price_range": "$79.99",
+      "specs": {},
+      "source_urls": [
+        "https://www.amazon.com/dp/B08D6HNHGV"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable option with macro keys."
+    }
+  ]
+}

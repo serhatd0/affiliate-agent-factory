@@ -1,0 +1,126 @@
+{
+  "products": [
+    {
+      "name": "Erkek Kalın Örgü Triko Hırka Düğmeli ve Fermuarlı Cepli",
+      "brand": "Çizgi Triko",
+      "model": "5248M",
+      "category": "Best overall",
+      "price_range": "₺299 - ₺499",
+      "specs": {},
+      "source_urls": [
+        "https://www.hepsiburada.com/erkek-kalin-orgu-triko-hirka-dugmeli-ve-fermuarli-cepli-klasik-kalip-5248m-p-HBCV0000A71IMI?magaza=%C3%87izgi%20Triko"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Popular model, highly rated"
+    },
+    {
+      "name": "Erkek İnce Triko Hırka V Yaka",
+      "brand": "Kozza",
+      "model": "KZ-2026",
+      "category": "Best budget",
+      "price_range": "₺199 - ₺299",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-04-01",
+      "briefNote": "Affordable option with good reviews"
+    },
+    {
+      "name": "Erkek Slim Fit Pamuklu Hırka",
+      "brand": "Beymen",
+      "model": "BHN-2026",
+      "category": "Best premium",
+      "price_range": "₺599 - ₺899",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-04-01",
+      "briefNote": "Premium quality, great for stylish occasions"
+    },
+    {
+      "name": "Erkek Yüksek Yaka Hırka",
+      "brand": "Koton",
+      "model": "KOT-2026",
+      "category": "Best for layering",
+      "price_range": "₺249 - ₺399",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-30",
+      "briefNote": "Versatile for layering in colder months"
+    },
+    {
+      "name": "Erkek Regular Fit Triko Hırka",
+      "brand": "Mavi",
+      "model": "MV-2026",
+      "category": "Best value",
+      "price_range": "₺349 - ₺499",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-04-01",
+      "briefNote": "Great value for quality knitwear"
+    },
+    {
+      "name": "Erkek Kapüşonlu Hırka",
+      "brand": "Defacto",
+      "model": "DEF-2026",
+      "category": "Best casual",
+      "price_range": "₺199 - ₺299",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-30",
+      "briefNote": "Casual and comfortable, perfect for everyday wear"
+    },
+    {
+      "name": "Erkek Düğmeli Hırka",
+      "brand": "Lacoste",
+      "model": "LAC-2026",
+      "category": "Best for sports",
+      "price_range": "₺499 - ₺749",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-04-01",
+      "briefNote": "Sporty design, good for active lifestyles"
+    },
+    {
+      "name": "Erkek Örgü Hırka",
+      "brand": "H&M",
+      "model": "HM-2026",
+      "category": "Best eco-friendly option",
+      "price_range": "₺299 - ₺399",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-29",
+      "briefNote": "Sustainably made with organic materials"
+    },
+    {
+      "name": "Erkek Renkli Hırka",
+      "brand": "Zara",
+      "model": "ZRA-2026",
+      "category": "Best stylish",
+      "price_range": "₺399 - ₺599",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-31",
+      "briefNote": "Trendy colors, great for fashion-forward individuals"
+    },
+    {
+      "name": "Erkek Dikişsiz Triko Hırka",
+      "brand": "Penti",
+      "model": "PNT-2026",
+      "category": "Best seamless",
+      "price_range": "₺250 - ₺400",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-04-01",
+      "briefNote": "Seamless design for maximum comfort"
+    }
+  ]
+}

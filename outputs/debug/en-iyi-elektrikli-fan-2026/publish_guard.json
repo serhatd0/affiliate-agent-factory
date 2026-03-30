@@ -1,0 +1,12 @@
+{
+  "allowed": true,
+  "groundingAudit": {
+    "unverified_products_used": [],
+    "suspicious_model_names": [],
+    "normalized_matches": [],
+    "unmatched_products": [],
+    "partially_verified_products": [],
+    "warnings": [],
+    "passed": true
+  }
+}

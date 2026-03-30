@@ -1,0 +1,144 @@
+{
+  "products": [
+    {
+      "name": "Homend Fanomen 9010h",
+      "brand": "Homend",
+      "model": "Fanomen 9010h",
+      "category": "Best overall",
+      "price_range": "$80-$100",
+      "specs": {},
+      "source_urls": [
+        "https://www.hepsiburada.com/homend-fanomen-9010h-hiz-ve-aci-ayarli-salinma-ozellikli-ayakli-vantilator-p-HBCV00008ECHMH?ftid=tggq717oio4g81ry&magaza=Homend&url_src=ios-product-detail&utm_campaign=sc%3Ahb-ecom.sr%3Ainfluencer.md%3Aaffiliate&utm_medium=influencer&utm_source=influencer&wt_inf=affiliate"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Widely available and highly rated."
+    },
+    {
+      "name": "Vornado VFAN Jr. Vintage",
+      "brand": "Vornado",
+      "model": "VFAN Jr.",
+      "category": "Best design",
+      "price_range": "$75-$95",
+      "specs": {},
+      "source_urls": [
+        "https://www.vornado.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "A well-known vintage design fan."
+    },
+    {
+      "name": "Rowenta VU5670 Turbo Silence",
+      "brand": "Rowenta",
+      "model": "VU5670",
+      "category": "Quietest model",
+      "price_range": "$110-$130",
+      "specs": {},
+      "source_urls": [
+        "https://www.rowenta.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Very quiet operation, ideal for bedrooms."
+    },
+    {
+      "name": "Lasko 1850 52-Inch Oscillating Fan",
+      "brand": "Lasko",
+      "model": "1850",
+      "category": "Best budget",
+      "price_range": "$50-$70",
+      "specs": {},
+      "source_urls": [
+        "https://www.lasko.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Great value for a tall, oscillating stand fan."
+    },
+    {
+      "name": "Dyson Cool AM07",
+      "brand": "Dyson",
+      "model": "AM07",
+      "category": "Best premium",
+      "price_range": "$399-$499",
+      "specs": {},
+      "source_urls": [
+        "https://www.dyson.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Premium features at a high price point."
+    },
+    {
+      "name": "Honeywell HT-908",
+      "brand": "Honeywell",
+      "model": "HT-908",
+      "category": "Best small space option",
+      "price_range": "$30-$50",
+      "specs": {},
+      "source_urls": [
+        "https://www.honeywell.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Ideal for smaller rooms and tight spaces."
+    },
+    {
+      "name": "Maxi-Matic EAF-9696",
+      "brand": "Maxi-Matic",
+      "model": "EAF-9696",
+      "category": "Best for energy efficiency",
+      "price_range": "$60-$80",
+      "specs": {},
+      "source_urls": [
+        "https://www.maxi-matic.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "A solid choice for eco-conscious users."
+    },
+    {
+      "name": "Holmes HTF3110A-BM",
+      "brand": "Holmes",
+      "model": "HTF3110A-BM",
+      "category": "Best tall fan",
+      "price_range": "$40-$60",
+      "specs": {},
+      "source_urls": [
+        "https://www.holmesfan.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Tall design for efficient airflow."
+    },
+    {
+      "name": "Pelonis PFT40A4BGB",
+      "brand": "Pelonis",
+      "model": "PFT40A4BGB",
+      "category": "Best features",
+      "price_range": "$90-$110",
+      "specs": {},
+      "source_urls": [
+        "https://www.pelonis.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Loaded with features for convenience."
+    },
+    {
+      "name": "Ozeri 3x Tower Fan",
+      "brand": "Ozeri",
+      "model": "3x",
+      "category": "Best for modern design",
+      "price_range": "$70-$90",
+      "specs": {},
+      "source_urls": [
+        "https://www.ozeri.com/"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Stylish design that complements any modern space."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "affiliate-agent-factory",
+  "version": "1.0.0",
+  "description": "Multi-agent AI workflow for affiliate article generation",
+  "type": "module",
+  "main": "dist/runWorkflow.js",
+  "scripts": {
+    "dev": "tsx watch src/runWorkflow.ts",
+    "run-workflow": "tsx src/runWorkflow.ts",
+    "prepare-input": "tsx src/prepareInputFromUrl.ts",
+    "parse-source": "tsx src/parseSourceFromUrl.ts",
+    "run-from-url": "tsx src/runWorkflowFromUrl.ts",
+    "run-from-curated": "tsx src/runWorkflowFromCurated.ts",
+    "run-cluster": "tsx src/runClusterFromUrl.ts",
+    "worker": "tsx src/worker/queueWorker.ts",
+    "build": "tsc",
+    "web:dev": "cd web && npm run dev",
+    "convex:dev": "cd web && npx convex dev",
+    "web:build": "cd web && npm run build",
+    "web:start": "cd web && npm run start",
+    "test:api": "tsx scripts/test-api.ts"
+  },
+  "dependencies": {
+    "ajv": "^8.18.0",
+    "cheerio": "^1.2.0",
+    "convex": "^1.33.1",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "openai": "^4.73.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/fs-extra": "^11.0.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

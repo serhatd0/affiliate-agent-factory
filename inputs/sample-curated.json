@@ -1,0 +1,15 @@
+{
+  "keyword": "best smart home devices for 2026",
+  "language": "en",
+  "locale": "en-US",
+  "currency": "USD",
+  "market": "United States",
+  "generate_individual_articles": true,
+  "generate_roundup_article": true,
+  "affiliate_links": {
+    "Amazon Echo Dot (5th Gen)": "https://www.amazon.com/dp/B09B8V1LZ3",
+    "Google Nest Hub (2nd Gen)": "https://www.amazon.com/dp/B09B8V1LZ4",
+    "Philips Hue Bridge": "https://www.amazon.com/dp/B09B8V1LZ5"
+  },
+  "default_affiliate_url": "https://www.amazon.com/s?k=smart+home"
+}

@@ -1,0 +1,23 @@
+{
+  "allowed": false,
+  "reason": "Review not approved",
+  "details": [
+    "review_output.approved is not true"
+  ],
+  "groundingAudit": {
+    "unverified_products_used": [],
+    "suspicious_model_names": [],
+    "normalized_matches": [
+      {
+        "article_product": "Homend Fanomen 9010h Hız ve Açı Ayarlı Salınma Özellikli Ayaklı",
+        "grounded_product": "Homend Homend Fanomen 9010h Hız ve Açı Ayarlı Salınma Özellikli Ayaklı"
+      }
+    ],
+    "unmatched_products": [],
+    "partially_verified_products": [],
+    "warnings": [
+      "Product name normalized: \"Homend Fanomen 9010h Hız ve Açı Ayarlı Salınma Özellikli Ayaklı\" matched grounded \"Homend Homend Fanomen 9010h Hız ve Açı Ayarlı Salınma Özellikli Ayaklı\""
+    ],
+    "passed": true
+  }
+}

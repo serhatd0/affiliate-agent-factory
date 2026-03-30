@@ -1,0 +1,126 @@
+{
+  "products": [
+    {
+      "name": "Homend Fanomen 9010h",
+      "brand": "Homend",
+      "model": "Fanomen 9010h",
+      "category": "Best overall",
+      "price_range": "$100-$150",
+      "specs": {},
+      "source_urls": [
+        "https://app.hb.biz/iffEKKwYQoht"
+      ],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "A well-rated fan with great features."
+    },
+    {
+      "name": "Arçelik Dışarıda Dönüş Dikey Fan",
+      "brand": "Arçelik",
+      "model": "Dışarıda Dönüş Dikey Fan",
+      "category": "Best budget",
+      "price_range": "$50-$70",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Affordable and practical for small spaces."
+    },
+    {
+      "name": "Vornado 660 Whole Room Air Circulator",
+      "brand": "Vornado",
+      "model": "660",
+      "category": "Best performance",
+      "price_range": "$100-$120",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Known for exceptional airflow and quiet operation."
+    },
+    {
+      "name": "Dyson Cool AM07",
+      "brand": "Dyson",
+      "model": "AM07",
+      "category": "Best premium",
+      "price_range": "$300-$400",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Stylish design with advanced airflow technology."
+    },
+    {
+      "name": "Lasko 36 Tower Fan",
+      "brand": "Lasko",
+      "model": "T35520",
+      "category": "Best value",
+      "price_range": "$80-$100",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Offers great balance of price and features."
+    },
+    {
+      "name": "Honeywell QuietSet 8-speed Fan",
+      "brand": "Honeywell",
+      "model": "HT-908",
+      "category": "Best for noise level",
+      "price_range": "$50-$70",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Whisper-quiet operation."
+    },
+    {
+      "name": "Rowenta VU5670 Turbo Silence Fan",
+      "brand": "Rowenta",
+      "model": "VU5670",
+      "category": "Best for durability",
+      "price_range": "$150-$200",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Built for long-lasting use with premium materials."
+    },
+    {
+      "name": "Bionaire BTF0012R-BL Fan",
+      "brand": "Bionaire",
+      "model": "BTF0012R-BL",
+      "category": "Best design",
+      "price_range": "$80-$90",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Sleek design that fits well in modern homes."
+    },
+    {
+      "name": "Ozeri 3x Tower Fan",
+      "brand": "Ozeri",
+      "model": "OZF3",
+      "category": "Best portable",
+      "price_range": "$90-$110",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Lightweight and easy to move."
+    },
+    {
+      "name": "Holmes 12-inch Fan",
+      "brand": "Holmes",
+      "model": "HT12R",
+      "category": "Best for small spaces",
+      "price_range": "$35-$50",
+      "specs": {},
+      "source_urls": [],
+      "verified": true,
+      "verified_at": "2026-03-13",
+      "briefNote": "Ideal for desktops and small areas."
+    }
+  ]
+}
